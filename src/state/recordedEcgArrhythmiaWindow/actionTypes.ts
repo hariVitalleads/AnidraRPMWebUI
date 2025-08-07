@@ -1,0 +1,2 @@
+export const GET_RECORDED_ECG_ARRHYTHMIA_WINDOW =
+  'recordedEcgArrhythmiaWindow/getPatientRecordedEcgArrhythmiaWindow'

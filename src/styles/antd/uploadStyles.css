@@ -1,0 +1,9 @@
+.ant-upload.ant-upload-select {
+  margin: 0px !important;
+  background: #8faadc !important;
+  color: white;
+}
+
+span.anticon.anticon-delete {
+  padding: 11px 3px;
+}

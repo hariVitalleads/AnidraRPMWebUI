@@ -1,0 +1,60 @@
+.explorerMenuCollapse {
+  border: none;
+  border-radius: 0px;
+  background-color: #f2f7fc;
+}
+
+.explorerMenuCollapse > .ant-collapse-item {
+  background-color: #f2f7fc;
+  border-radius: 0px !important;
+}
+
+.explorerInnerMenu > div {
+  background-color: #f2f7fc;
+  border-radius: 0px !important;
+}
+
+.ant-collapse-item-active.explorerInnerMenu > .ant-collapse-header {
+  background: #deebf7 !important;
+  color: #595959;
+  font-weight: 700 !important;
+}
+
+.ant-collapse-item.explorerInnerMenu > .ant-collapse-header {
+  padding: 5px 20px;
+  font-size: 0.85em;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.ant-collapse-item.explorerInnerMenu
+  > .ant-collapse-content
+  > .ant-collapse-content-box {
+  padding: 0px;
+  background-color: #f2f7fc;
+  height: calc(100vh - 40px - 25px - (7 * 33.1px) - 40px);
+  overflow-y: auto;
+}
+
+.explorerInnerMenu > .ant-collapse-header > span {
+  flex: none !important;
+}
+
+/* .ant-collapse-item-active.explorerInnerMenu>.ant-collapse-content>.ant-collapse-content-box{
+    height: calc(100vh - 40px - 25px - (5*32px) - 40px);
+} */
+/* "Warning" | "Critical" | "Urgent" */
+.alertAccordion .ant-collapse-expand-icon {
+  color: black;
+  height: 100%;
+}
+
+.prescriptionAccordion .ant-collapse-header {
+  align-items: center !important;
+}
+
+.prescriptionAccordion {
+  padding-bottom: 1px;
+  padding-top: 15px;
+}

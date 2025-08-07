@@ -1,0 +1,64 @@
+.ant-drawer-content-wrapper {
+  top: 0px !important;
+}
+
+.ant-drawer-title {
+  display: flex !important;
+  gap: 10px !important;
+}
+
+.ant-drawer-body {
+  padding: 60px !important;
+  padding-top: 40px !important;
+}
+
+.ant-drawer-top > .ant-drawer-content-wrapper:has(.newAppTypeDrawer) {
+  height: 80% !important;
+}
+
+.ant-drawer-mask {
+  background: transparent !important;
+}
+
+.formTypeDrawer {
+  background: #bdd7ee !important;
+}
+
+.newAppTypeDrawer {
+  background: #f2f2f2 !important;
+}
+
+.ant-drawer-header.ant-drawer-header-close-only {
+  border-bottom: none;
+  padding: 16px 10px;
+}
+
+.ant-drawer-header-title {
+  justify-content: flex-end;
+}
+
+button.ant-drawer-close {
+  margin: 0px !important;
+}
+
+.ant-drawer-content.menuTypeDrawer,
+.ant-drawer-content.formTypeDrawer {
+  height: calc(100vh - 65px);
+}
+
+.menuTypeDrawer > div > .ant-drawer-body {
+  padding: 0px !important;
+  overflow: hidden;
+}
+
+.menuTypeDrawer {
+  background: #f2f7fc !important;
+}
+
+.openScreen > * > .ant-drawer-mask {
+  display: none;
+}
+
+.myAccountDrawer .ant-drawer-body {
+  overflow: hidden;
+}

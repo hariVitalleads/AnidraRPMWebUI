@@ -1,0 +1,1 @@
+export const LOCAL_TIME_ZONE = Intl.DateTimeFormat().resolvedOptions().timeZone; 

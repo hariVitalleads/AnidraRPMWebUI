@@ -1,0 +1,44 @@
+.ant-select-dropdown.mainSelectDropdown {
+  background: #b2d0ec;
+  border-radius: 0;
+  padding: 0px;
+  width: auto !important;
+}
+
+.mainOption {
+  border-bottom: 2px solid #dae3f3;
+  border-radius: 0px !important;
+  display: flex;
+  align-items: center;
+}
+
+.mainOptionUnderGroup {
+  border-bottom: 2px solid transparent;
+  border-radius: 0px !important;
+  display: flex;
+  align-items: center;
+}
+
+.mainOption.ant-select-item-option-selected,
+.mainOptionUnderGroup.ant-select-item-option-selected {
+  background: transparent !important;
+}
+
+.ant-select-item.ant-select-item-group {
+  font-size: 0.9em;
+  color: black;
+  border-radius: 0px !important;
+  border-top: 2px solid #dae3f3;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+span.ant-select-item-option-state {
+  position: absolute;
+  right: 10px;
+}
+
+.rc-virtual-list-holder {
+  max-height: 100vh !important;
+  overflow: visible;
+}

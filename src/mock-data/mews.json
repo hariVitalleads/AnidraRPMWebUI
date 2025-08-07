@@ -1,0 +1,28 @@
+{
+  "mews": [
+    {
+      "patientKey": "PKxNptNA5FJYztffbc7h",
+      "y": 5,
+      "vital": "resp",
+      "x": 1
+    },
+    {
+      "patientKey": "PKxNptNA5FJYztffbc7h",
+      "y": 25,
+      "vital": "resp",
+      "x": 1
+    },
+    {
+      "patientKey": "PKxNptNA5FJYztffbc7h",
+      "y": 15,
+      "vital": "resp",
+      "x": 3
+    },
+    {
+      "patientKey": "PKxNptNA5FJYztffbc7h",
+      "y": 35,
+      "vital": "resp",
+      "x": 3
+    }
+  ]
+}

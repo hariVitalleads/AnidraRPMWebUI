@@ -1,0 +1,15 @@
+.modalSuggestion.ant-modal.css-dev-only-do-not-override-9ntgx0 {
+  margin: 0px !important;
+  width: 100vw !important;
+  top: 40px;
+  height: calc(100vh - 40px);
+}
+
+.modalSuggestion > .ant-modal-content {
+  width: 100vw;
+  border-radius: 0px !important;
+  height: calc(100vh - 40px);
+  background: rgb(255 255 255 / 47%) !important;
+  display: flex;
+  justify-content: center;
+}

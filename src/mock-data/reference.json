@@ -1,0 +1,384 @@
+{
+  "o2_Saturation": {
+      "normal_range": {
+        "min": 93,
+        "max": 100,
+        "color": "#ffffff"
+      },
+      "warning_range": {
+        "min": 90,
+        "max": 93,
+        "color": "#ffff99"
+      },
+      "at_risk_range": {
+        "min": 85,
+        "max": 90,
+        "color": "#ffcc66"
+      },
+      "danger_range": {
+        "min": 80,
+        "max": 85,
+        "color": "#ff9933"
+      }
+  },
+  "o2_Saturation_banded": {
+    "normal_range": {
+      "min": 4,
+      "max": 5,
+      "color": "#ffffff"
+    },
+    "warning_range": {
+      "min": 3,
+      "max": 4,
+      "color": "#ffff99"
+    },
+    "at_risk_range": {
+      "min": 2,
+      "max": 3,
+      "color": "#ffcc66"
+    },
+    "danger_range": {
+      "min": 1,
+      "max": 2,
+      "color": "#ff9933"
+    }
+  },
+  "respiratory_rate": {
+    "upper_met_range": {
+      "min": 37,
+      "max": 40,
+      "color": "#9966ff"
+    },
+    "upper_danger_range": {
+      "min": 35,
+      "max": 37,
+      "color": "#ff9933"
+    },
+    "upper_at_risk_range": {
+      "min": 30,
+      "max": 35,
+      "color": "#ffcc66"
+    },
+    "upper_warning_range": {
+      "min": 20,
+      "max": 30,
+      "color": "#ffff99"
+    },
+    "normal_range": {
+      "min": 8,
+      "max": 20,
+      "color": "#ffffff"
+    },
+    "lower_danger_range": {
+      "min": 4,
+      "max": 8,
+      "color": "#ff9933"
+    },
+    "lower_met_range": {
+      "min": 1,
+      "max": 4,
+      "color": "#9966ff"
+    }
+  },
+  "banded_respiratory_rate": {
+    "upper_met_range": {
+      "min": 7,
+      "max": 8,
+      "color": "#9966ff"
+    },
+    "upper_danger_range": {
+      "min": 6,
+      "max": 7,
+      "color": "#ff9933"
+    },
+    "upper_at_risk_range": {
+      "min": 5,
+      "max": 6,
+      "color": "#ffcc66"
+    },
+    "upper_warning_range": {
+      "min": 4,
+      "max": 5,
+      "color": "#ffff99"
+    },
+    "normal_range": {
+      "min": 3,
+      "max": 4,
+      "color": "#ffffff"
+    },
+    "lower_danger_range": {
+      "min": 2,
+      "max": 3,
+      "color": "#ff9933"
+    },
+    "lower_met_range": {
+      "min": 1,
+      "max": 2,
+      "color": "#9966ff"
+    }
+  },
+  "pulseRate": {
+    "upper_met_range": {
+      "min": 140,
+      "max": 150,
+      "color": "#9966ff"
+    },
+    "upper_danger_range": {
+      "min": 130,
+      "max": 140,
+      "color": "#ff9933"
+    },
+    "upper_at_risk_range": {
+      "min": 110,
+      "max": 130,
+      "color": "#ffcc66"
+    },
+    "upper_warning_range": {
+      "min": 100,
+      "max": 110,
+      "color": "#ffff99"
+    },
+    "normal_range": {
+      "min": 50,
+      "max": 100,
+      "color": "#ffffff"
+    },
+    "lower_warning_range": {
+      "min": 40,
+      "max": 50,
+      "color": "#ffff99"
+    },
+    "lower_met_range": {
+      "min": 30,
+      "max": 40,
+      "color": "#9966ff"
+    }
+  },
+  "pulse_rate_banded": {
+    "upper_met_range": {
+      "min": 7,
+      "max": 8,
+      "color": "#9966ff"
+    },
+    "upper_danger_range": {
+      "min": 6,
+      "max": 7,
+      "color": "#ff9933"
+    },
+    "upper_at_risk_range": {
+      "min": 5,
+      "max": 6,
+      "color": "#ffcc66"
+    },
+    "upper_warning_range": {
+      "min": 4,
+      "max": 5,
+      "color": "#ffff99"
+    },
+    "normal_range": {
+      "min": 3,
+      "max": 4,
+      "color": "#ffffff"
+    },
+    "lower_warning_range": {
+      "min": 2,
+      "max": 3,
+      "color": "#ffff99"
+    },
+    "lower_met_range": {
+      "min": 1,
+      "max": 2,
+      "color": "#9966ff"
+    }
+  },
+  "temperature": {
+    "upper_at_risk_range": {
+      "min": 38.5,
+      "max": 39
+    },
+    "upper_warning_range": {
+      "min": 38,
+      "max": 38.5
+    },
+    "normal_range": {
+      "min": 36,
+      "max": 38
+    },
+    "lower_warning_range": {
+      "min": 35,
+      "max": 36
+    },
+    "lower_at_risk_range": {
+      "min": 34,
+      "max": 35
+    },
+    "lower_danger_range": {
+      "min": 33,
+      "max": 34
+    }
+  },
+  "temperature_banded": {
+    "upper_at_risk_range": {
+      "min": 6,
+      "max": 7,
+      "color": "#ffcc66"
+    },
+    "upper_warning_range": {
+      "min": 5,
+      "max": 6,
+      "color": "#ffff99"
+    },
+    "normal_range": {
+      "min": 4,
+      "max": 5,
+      "color": "#ffffff"
+    },
+    "lower_warning_range": {
+      "min": 3,
+      "max": 4,
+      "color": "#ffff99"
+    },
+    "lower_at_risk_range": {
+      "min": 2,
+      "max": 3,
+      "color": "#ffcc66"
+    },
+    "lower_danger_range": {
+      "min": 2,
+      "max": 1,
+      "color": "#ff9933"
+    }
+  },
+  "urine": {
+    "upper_warning_range": {
+      "min": 800,
+      "max": 900,
+      "color": "#ffff99"
+    },
+    "normal_range": {
+      "min": 120,
+      "max": 800,
+      "color": "#ffffff"
+    },
+    "lower_at_risk_range": {
+      "min": 80,
+      "max": 120,
+      "color": "#ffcc66"
+    },
+    "lower_danger_range": {
+      "min": 0,
+      "max": 79,
+      "color": "#ff9933"
+    }
+  },
+  "urine_banded": {
+    "upper_warning_range": {
+      "min": 4,
+      "max": 5,
+      "color": "#ffff99"
+    },
+    "normal_range": {
+      "min": 3,
+      "max": 4,
+      "color": "#ffffff"
+    },
+    "lower_at_risk_range": {
+      "min": 2,
+      "max": 3,
+      "color": "#ffcc66"
+    },
+    "lower_danger_range": {
+      "min": 2,
+      "max": 1,
+      "color": "#ff9933"
+    }
+  },
+  "consciousness": {
+    "normal_range": {
+      "min": 4,
+      "max": 5,
+      "color": "#ffffff"
+    },
+    "lower_warning_range": {
+      "min": 3,
+      "max": 4,
+      "color": "#ffff99"
+    },
+    "lower_danger_range": {
+      "min": 2,
+      "max": 3,
+      "color": "#ff9933"
+    },
+    "lower_met_range": {
+      "min": 1,
+      "max": 2,
+      "color": "#9966ff"
+    }
+  },
+  "consciousness_banded": {
+    "normal_range": {
+      "min": 4,
+      "max": 5,
+      "color": "#ffffff"
+    },
+    "lower_warning_range": {
+      "min": 3,
+      "max": 4,
+      "color": "#ffff99"
+    },
+    "lower_danger_range": {
+      "min": 2,
+      "max": 3,
+      "color": "#ff9933"
+    },
+    "lower_met_range": {
+      "min": 1,
+      "max": 2,
+      "color": "#9966ff"
+    }
+  },
+  "pain": {
+    "upper_met_range": {
+      "min": 7,
+      "max": 10,
+      "color": "#9966ff"
+    },
+    "upper_danger_range": {
+      "min": 4,
+      "max": 7,
+      "color": "#ff9933"
+    },
+    "upper_warning_range": {
+      "min": 1,
+      "max": 4,
+      "color": "#ffff99"
+    },
+    "normal_range": {
+      "min": 0,
+      "max": 1,
+      "color": "#ffffff"
+    }
+  },
+  "pain_banded": {
+    "upper_met_range": {
+      "min": 4,
+      "max": 5,
+      "color": "#9966ff"
+    },
+    "upper_danger_range": {
+      "min": 3,
+      "max": 4,
+      "color": "#ff9933"
+    },
+    "upper_warning_range": {
+      "min": 2,
+      "max": 3,
+      "color": "#ffff99"
+    },
+    "normal_range": {
+      "min": 1,
+      "max": 2,
+      "color": "#ffffff"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+.disabledViewForm .ant-input-disabled,
+.disabledViewForm
+  .ant-select-disabled.ant-select:not(.ant-select-customize-input)
+  .ant-select-selector,
+.disabledViewForm .ant-picker-disabled,
+.disabledViewForm .ant-picker .ant-picker-input > input[disabled] {
+  background: white;
+  color: black;
+  cursor: auto;
+}
+
+.disabledViewForm .ant-form-item-label {
+  font-size: 1.2em;
+  font-weight: 600;
+}
+
+.alertConfigureForm .ant-form-item-label {
+  width: 170px;
+}
+
+.accountForm {
+  width: 100%;
+  padding-left: 20px;
+}
+
+.accountForm .ant-form-item-label {
+  text-align: left;
+}

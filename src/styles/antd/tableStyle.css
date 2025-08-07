@@ -1,0 +1,48 @@
+.ant-center {
+  text-align: center !important;
+}
+
+.ant-table {
+  margin: 0 !important;
+  transition: none !important;
+}
+
+.ant-table-thead th {
+  text-align: center;
+}
+
+.dashboardTable .ant-table-thead th {
+  font-size: 0.875rem;
+  height: 70px;
+}
+
+.dashboardTable .ant-table-tbody td {
+  font-size: 0.875rem;
+}
+
+.pageDataTable .ant-table-body {
+  min-height: auto !important;
+  max-height: calc(100vh - 260px) !important;
+  display: flex;
+}
+
+.pageDataTable.dashboardTable .ant-table-body {
+  min-height: auto !important;
+  max-height: calc(100vh - 370px) !important;
+  overflow-x: hidden;
+}
+
+.fullScreen .pageDataTable .ant-table-body {
+  min-height: auto !important;
+  max-height: calc(100vh - 196px) !important;
+  display: flex;
+}
+
+.fullScreen .pageDataTable.dashboardTable .ant-table-body {
+  min-height: auto !important;
+  max-height: calc(100vh - 196px) !important;
+}
+
+.clickable .ant-table-row {
+  cursor: pointer;
+}

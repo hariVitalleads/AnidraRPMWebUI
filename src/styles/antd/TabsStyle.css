@@ -1,0 +1,39 @@
+.componentPropsTab {
+  margin: 5px 0 0 0;
+}
+
+.componentPropsTab
+  > div
+  > .ant-tabs-nav-wrap
+  > .ant-tabs-nav-list
+  > .ant-tabs-tab.ant-tabs-tab-active {
+  background: #002060 !important;
+  border-bottom: 2px solid #dbe5f4;
+}
+
+.componentPropsTab
+  > div
+  > .ant-tabs-nav-wrap
+  > .ant-tabs-nav-list
+  > .ant-tabs-tab {
+  background: #b4c7e7 !important;
+  padding: 5px 10px !important;
+  margin: 0px 10px 0px 5px !important;
+  border-bottom: 2px solid transparent;
+  width: 85px;
+  display: flex;
+  justify-content: center;
+}
+
+.componentPropsTab
+  > div
+  > .ant-tabs-nav-wrap
+  > .ant-tabs-nav-list
+  > .ant-tabs-tab
+  > div {
+  color: white !important;
+}
+
+.componentPropsTab > div > .ant-tabs-nav-wrap {
+  border-bottom: 4px solid #002060;
+}
